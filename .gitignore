@@ -1,0 +1,14 @@
+# API key
+.env
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
